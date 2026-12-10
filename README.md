@@ -57,7 +57,7 @@ universe_domain = "googleapis.com"
 spreadsheet_key = "<Google Sheet id>"
 ```
 
-Source of the key: GCP project `ingredients-411515`; the original JSON key is in Google Drive `My Drive/ingredients/`.
+Source of the key: GCP project `ingredients-411515`, service account `jw-ingredients`. The key was rotated on 2026-12-10: the old key (which had been stored in Drive) is revoked, and the new key exists only in the local `.streamlit/secrets.toml` and the Streamlit Cloud secrets. Don't keep a copy of the JSON in Drive.
 
 ## How to run locally
 
