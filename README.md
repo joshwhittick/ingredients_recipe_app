@@ -4,6 +4,12 @@ Personal Streamlit app for planning the week's meals and building a combined sho
 
 Live: https://ingredients-planner-app.streamlit.app/ (Streamlit Community Cloud, deploys from `main`).
 
+## Where things live
+
+- **This repo** - all code and small data: the app (`ingredient.py`), `data/all_recipies.csv` (2023 BBC Food recipe URL list), and the 2023 scraper/test scripts in `legacy/2023/`.
+- **Google Drive `My Drive/ingredients/Ingredients_DB`** - the live recipe database (a native Google Sheet). The app reads and writes it; edit it there. It is not copied into the repo.
+- Older copies on Drive and iCloud (`Documents/Health/food/code/`) were consolidated here on 2026-12-10.
+
 ## Contents
 
 | Path | What it does |
